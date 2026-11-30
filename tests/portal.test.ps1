@@ -62,7 +62,7 @@ Assert-NotContains $html 'href="/documental" hidden' "Documental link must not b
 Assert-Contains $html "<strong>Copiloto Documental</strong>" "Missing Documental link label"
 Assert-Contains $html "<strong>Relatórios</strong>" "Missing relatorios link label"
 Assert-Contains $html 'href="https://ia.solutiongroup.com.br/erosao"' "Erosao link must use the production portal URL"
-Assert-Contains $html "<strong>APP de relatório de erosão</strong>" "Missing erosao link label"
+Assert-Contains $html "<strong>App de Campo</strong><small>Preencha fichas de campo, relatórios de erosão e relatórios diários de atividades.</small>" "Missing field app name or description"
 Assert-Contains $html 'href="/gestao-ia"' "Missing central AI cost management link"
 Assert-Contains $html "Administração e acessos" "Missing portal administration label"
 Assert-Contains $html "Gerencie pessoas, permissões por plataforma" "Missing access management description"
